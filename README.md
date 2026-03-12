@@ -5,7 +5,7 @@
 </div>  
 
 <div align="center">  
-<a href="https://kwevidienes.github.io/.github/crystalmaker">  
+<a href="https://swaffordnoora.github.io/.github/crystalmaker-structure-modeling">  
 <img src="https://img.shields.io/badge/GET_CrystalMaker-darkgreen?style=for-the-badge&logo=apple" alt="GET CrystalMaker">  
 </a>  
 </div>  
